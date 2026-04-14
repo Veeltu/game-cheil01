@@ -2,7 +2,7 @@
 [] mozna co jakis czas dac szybkiego klocka co kasuje przy kolizji i zycie zabiera ?
 
 
-
+al
 
 
 [o] jak boxy maja rozne predkosci to zatrzymuja sie w roznych miejscach / dla czego ? frame animation, przesowaja sie o frame animation co powoduje ze pojawiaja sie w roznych miejscach w zaleznosci od predkosci
